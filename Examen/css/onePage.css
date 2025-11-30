@@ -1,0 +1,571 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Nunito Sans", sans-serif;
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+}
+
+
+/* Personalizacion opciones menu  */
+
+.navbar {
+    background-color: #0d1440;
+}
+
+.logoHeader {
+    width: 350px;
+    height: auto;
+}
+
+.nav-item {
+    background-color: #0d1440;
+}
+
+.nav-item a {
+    font-size: 1.2rem;
+    font-weight: 500;
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    transition: all 0.3s ease-in;
+}
+
+.nav-item a:hover {
+    color: #C487E8;
+}
+
+.nav-item a:after {
+    color: #fff;
+}
+
+/* .nav-item a:visited {
+    color: #fff;
+} */
+
+.navigation-wrap .nav-item {
+    padding: 10px;
+    transition: all 200ms linear;
+}
+
+.navbar-nav {
+    width: 100%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+.dropdown-menu {
+    background-color: #C487E8;
+}
+
+.dropdown-menu a:hover {
+    background-color: #fff;
+    color: #C487E8;
+    border-radius: 0;
+    transition: all 0.3s ease-in;
+}
+
+.navbar .dropdown-menu .dropdown-item {
+    color: #fff !important;
+    font-weight: bold;
+    background-color: transparent;
+}
+
+.navbar .dropdown-menu .dropdown-item:hover,
+.navbar .dropdown-menu .dropdown-item:focus {
+    background-color: #fff !important;
+    color: #C487E8 !important;
+    border-radius: 0;
+}
+
+.nav-link {
+    color: #fff;
+}
+
+.navbar .dropdown-toggle {
+    color: #fff !important;
+}
+
+.navbar .dropdown-toggle:hover {
+    color: #C487E8 !important;
+}
+
+
+/* Personalizar menu hamburguesa */
+
+.navbar-toggler {
+    background-color: #C487E8;
+    border: 2px solid #fff;
+}
+
+/* icono de 3 lineas horizontales */
+.navbar-toggler i {
+    color: #fff;
+    font-size: 30px;
+}
+
+.navbar-toggler:hover {
+    background-color: #FFC700;
+}
+
+
+/* Secciones */
+
+.banner {
+    background: linear-gradient(rgba(13, 20, 64, 0.7), rgba(13, 20, 64, 0.9)), url('../img/banner1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    padding: 120px 0 80px;
+    text-align: center;
+    height: 450px;
+}
+
+.banner h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+    color: #FFC700;
+}
+
+.banner p {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.strongParrafo {
+    color: #C487E8;
+    font-size: 1.6rem;
+}
+
+/* .seccion1 {
+    background-color: #C487E8;
+}
+
+.seccion1 h2 {
+    color: #0d1440;
+    font-size: 2.5rem;
+} */
+
+.seccion1 .tituloSeccion1 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #FFC700;
+    position: relative;
+}
+
+.seccion1 .tituloSeccion1:after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: #0d1440;
+    margin: 15px auto;
+}
+
+.seccion1 h3 {
+    color: #FFC700;
+}
+
+.parrafoSeccion1 {
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+.feature-card {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    margin-bottom: 30px;
+    height: 100%;
+}
+
+.feature-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.feature-card-body {
+    padding: 20px;
+}
+
+.tarjetaSeccion1 h3 {
+    color: #FFC700;
+    margin-bottom: 20px;
+}
+
+.masInformacion {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.botonSeccion1 {
+    background-color: #FFC700;
+    font-size: 1.2rem;
+    color: #0d1440;
+}
+
+.botonSeccion1:hover {
+    background-color: #d8a901;
+}
+
+.seccion2 {
+    background-image: url("../img/banner2.png");
+    /* background: linear-gradient(rgba(13, 20, 64, 0.5), rgba(13, 20, 64, 0.7)), url('../img/banner2.jpg'); */
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 350px;
+    background-attachment: fixed;
+    width: 100%;
+    background-size: cover;
+}
+
+.seccion2 h2 {
+    color: #fff;
+    font-weight: bold;
+    font-size: 60px;
+    padding-top: 100px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.seccion3 .tituloSeccion3 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: rgb(255, 199, 0);
+    position: relative;
+}
+
+.seccion3 .tituloSeccion3:after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: #0d1440;
+    margin: 15px auto;
+}
+
+.parrafoSeccion3 {
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+.carousel-item img {
+    height: 627px;
+    width: 1200px;
+}
+
+.carousel-caption {
+    background-color: rgba(255, 199, 0, 0.7);
+    border-radius: 20px;
+}
+
+.carousel-caption h5 {
+    font-weight: bold;
+    color: #fff;
+}
+
+.carousel-caption p {
+    font-weight: bold;
+    color: #fff;
+}
+
+.seccion4 {
+    background-color: #9366ad;
+}
+
+.seccion4 .tituloSeccion4 {
+    text-align: center;
+    margin-bottom: 4rem;
+    color: #fff;
+    position: relative;
+}
+
+.seccion4 .tituloSeccion4:after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: #FFC700;
+    margin: 15px auto;
+}
+
+.seccion4 h4 {
+    color: #0d1440;
+    margin-bottom: 20px;
+}
+
+.textoUbicacion {
+    color: #fff;
+    text-align: center;
+}
+
+.direccion h5, .horario h5, .parking h5 {
+    color: #FFC700;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* .horario h5 {
+    color: #FFC700;
+} */
+
+.nota {
+    font-size: 0.8rem;
+}
+
+.direccionIcon, .horarioIcon, .parkingIcon {
+    font-size: 5rem;
+    color: #FFC700;
+}
+
+.seccion5 .tituloSeccion5 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #C487E8;
+    position: relative;
+}
+
+.seccion5 .tituloSeccion5:after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: #0d1440;
+    margin: 15px auto;
+}
+
+.parrafoSeccion5 {
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+.feature-card {
+    text-align: center;
+}
+
+.informacionTarjeta h3 {
+    margin-bottom: 20px;
+    color: #C487E8;
+}
+
+.botonSeccion5 {
+    background-color: #C487E8;
+    border-color: #9366ad;
+}
+
+.botonSeccion5:hover {
+    background-color: #9366ad;
+    border-color: #9366ad;
+}
+
+.informacionTarjeta {
+    height: 210px;
+}
+
+.informacionTarjeta h3 {
+    height: 70px;
+}
+
+
+/*boton ScrollTop*/
+
+.botonScrollTop {
+    position: fixed;
+    height: 45px;
+    width: 42px;
+    background-color: #C487E8;
+    right: 50px;
+    bottom: 50%;
+    text-align: center;
+    line-height: 45px;
+    color: #000;
+    font-size: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+footer {
+    background-color: rgb(13, 20, 64);
+    position: relative;
+    align-items: center;
+}
+
+footer p {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 500;
+    padding-top: 15px;
+}
+
+.logoFooter {
+    width: 200px;
+    height: auto;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+}
+
+.contenidoFooter {
+    position: relative;
+    align-items: center;
+}
+
+.uil-copyright {
+    color: #fff;
+    font-size: 1.2rem;
+}
+
+.uil-facebook {
+    color: #fff;
+    font-size: 2rem;
+}
+
+.uil-instagram {
+    color: #fff;
+    font-size: 2rem;
+}
+
+
+/* 
+    Dispositivo = Dispositivos con muy baja resolución (Pequeños)
+    Pantalla = 320px to 479px. 
+    Por lo general se usa y se puede observar con la extensión "simulador móvil"
+*/
+
+@media (min-width: 320px) and (max-width: 480px) {
+    .navbar-brand img {
+        width: 68px;
+    }
+    .nav-item a {
+        font-size: 17px;
+    }
+    .banner h1 {
+        font-size: 55px;
+    }
+    .seccion1 h2 {
+        font-size: 27px;
+    }
+    .seccion2 .tituloSeccion2 {
+        font-size: 45px;
+    }
+    .seccion3 h2 {
+        font-size: 45px;
+    }
+    .seccion4 .tituloSeccion4 {
+        font-size: 45px;
+    }
+    .tituloSeccion5 {
+        font-size: 45px;
+    }
+    footer p {
+        font-size: 15px;
+    }
+    .botonScrollTop {
+        background-color: #C487E8;
+        right: 13px;
+    }
+}
+
+
+/* 
+    Dispositivo = Tablets con baja resolución, móviles , móviles (Landscape = orientación horizontal)
+    Pantalla = 481px a 767px. Esta medida se puede observar con el navegador minimizandolo
+*/
+
+@media (min-width: 481px) and (max-width: 767px) {
+    .navbar-brand img {
+        width: 90px;
+    }
+    .nav-item a {
+        font-size: 19px;
+    }
+    .banner h1 {
+        font-size: 75px;
+    }
+    .seccion1 h2 {
+        font-size: 30px;
+    }
+    .seccion2 .tituloSeccion2 {
+        font-size: 50px;
+    }
+    .seccion3 h2 {
+        font-size: 50px;
+    }
+    .seccion4 .tituloSeccion4 {
+        font-size: 50px;
+    }
+    .tituloSeccion5 {
+        font-size: 50px;
+    }
+    footer p {
+        font-size: 18px;
+    }
+    .botonScrollTop {
+        background-color: #C487E8;
+        right: 13px;
+    }
+}
+
+
+/* 
+    Dispositivo = Tablets, Ipads (portrait = verticales)
+    Pantalla = 768px a 1024px
+*/
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    .navbar-brand img {
+        width: 100px;
+    }
+    .nav-item a {
+        font-size: 25px;
+    }
+    .banner h1 {
+        font-size: 85px;
+    }
+    .seccion1 h2 {
+        font-size: 55px;
+    }
+    .seccion2 .tituloSeccion2 {
+        font-size: 65px;
+    }
+    .seccion3 h2 {
+        font-size: 65px;
+    }
+    .seccion4 .tituloSeccion4 {
+        font-size: 65px;
+    }
+    .tituloSeccion5 {
+        font-size: 65px;
+    }
+    footer p {
+        font-size: 18px;
+    }
+    .botonScrollTop {
+        background-color: #C487E8;
+        right: 13px;
+    }
+}
+
+.botonScrollTop {
+    background-color: #C487E8;
+    right: 13px;
+}
